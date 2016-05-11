@@ -24,9 +24,9 @@ dhclient -v wlan1
 ```
 
 ### 2.実行権限を与える
-```bash
+```
 # chmod +x wlan-set-wli-uc.sh
 ```
 
 ### 3.自動起動に追加
-`/etc/rc.local`にさっきのスクリプトのある場所を追加('exit 0'の上)
+`/etc/rc.local`にさっきのスクリプトのある場所を追加(`exit 0`の上)
