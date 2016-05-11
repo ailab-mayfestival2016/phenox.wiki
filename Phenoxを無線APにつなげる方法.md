@@ -24,9 +24,9 @@ dhclient -v wlan1
 ```
 
 ### 2.実行権限を与える
-```shell-session
-# chmod +x wlan-set-wli-uc.sh
-# cd test
+```sh
+$ chmod +x wlan-set-wli-uc.sh
+$ cd test
 ```
 
 ### 3.自動起動に追加
