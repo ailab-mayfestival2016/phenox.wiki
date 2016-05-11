@@ -24,7 +24,7 @@ dhclient -v wlan1
 ```
 
 ### 2.実行権限を与える
-```sh
+```bash
 $ chmod +x wlan-set-wli-uc.sh
 $ cd test
 ```
