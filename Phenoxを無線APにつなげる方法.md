@@ -2,7 +2,7 @@
 `/root/setting/wlan-set-wli-uc.sh`のうちいくつかをコメントアウト
 (SSIDとPASSはつなげる先に合わせて変更）
 
-```bash
+```bash:wlan-set-wli-uc.sh
 #!/bin/sh
 
 ifconfig wlan1 up
