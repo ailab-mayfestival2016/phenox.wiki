@@ -1,4 +1,4 @@
-1.通信を始めるスクリプトを書く
+### 1.通信を始めるスクリプトを書く
 `/root/setting/wlan-set-wli-uc.sh`のうちいくつかをコメントアウト
 (SSIDとPASSはつなげる先に合わせて変更）
 
@@ -11,7 +11,7 @@ wpa_supplicant -Dwext -iwlan1 -c /etc/wpa_supplicant/wpa_supplicant.conf -B
  
 wpa_cli -iwlan1 remove_network 0 
 wpa_cli -iwlan1 add_network 0 
-#wpa_cli -iwlan1 set_network 0 proto RSN 
+#wpad5e44faaf93adb217defc0afb07de32_cli -iwlan1 set_network 0 proto RSN 
 #wpa_cli -iwlan1 set_network 0 key_mgmt WPA-PSK 
 wpa_cli -iwlan1 set_network 0 ssid '"SSID"' 
 wpa_cli -iwlan1 set_network 0 psk '"PASS"' 
@@ -23,10 +23,10 @@ dhclient -v wlan1
 
 ```
 
-1.実行権限を与える
+### 2.実行権限を与える
 ```bash
 # chmod +x wlan-set-wli-uc.sh
 ```
 
-1.自動起動に追加
+### 3.自動起動に追加
 `/etc/rc.local`にさっきのスクリプトのある場所を追加('exit 0'の上)
