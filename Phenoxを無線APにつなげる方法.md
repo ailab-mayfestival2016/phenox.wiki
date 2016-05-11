@@ -20,8 +20,8 @@ wpa_cli -iwlan1 set_network 0 psk '"PASS"'
 wpa_cli -iwlan1 enable_network 0
 sleep 3
 dhclient -v wlan1
-
 ```
+
 
 ### 2.実行権限を与える
 ```shell-session
